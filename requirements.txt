@@ -1,0 +1,6 @@
+feedparser
+motor
+openai
+datasketch
+fastapi
+uvicorn
